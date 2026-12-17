@@ -6,14 +6,14 @@ permalink: /teaching/2026-fall-measurement-discrimination-inequality
 venue: "Ludwig Maximilian University of Munich"
 date: 2026-10-12
 location: "Munich, Germany"
-syllabusurl: "/files/syllabus-discrimination-inequality-20261130.pdf"
+syllabusurl: "/files/syllabus-discrimination-inequality-20261217.pdf"
 noindex: true
 sitemap: false
 ---
 
 A seminar on the conceptual and methodological challenges involved in measuring inequality and discrimination across the social sciences.
 
-[Download syllabus](/files/syllabus-discrimination-inequality-20261130.pdf) (updated 30-11-2026)
+[Download syllabus](/files/syllabus-discrimination-inequality-20261217.pdf) (updated 17-12-2026)
 
 ## Description
 
@@ -67,5 +67,13 @@ See the Week 2 and Week 4 slides.
 ### Week 8 (30.11.2026): Relative and Absolute Poverty
 
 [Slides](/files/discrimination-inequality-week8-slides.pdf)
+
+### Week 10 (14.12.2026): Intergenerational Mobility in the US and Denmark
+
+[Slides](/files/discrimination-inequality-week9-slides.pdf)
+
+### Week 12 (11.01.2027): Wealth Inequality
+
+[Handout](/files/discrimination-inequality-week12-handout.pdf)
 
 Slides for later weeks will be added here as the course progresses.
